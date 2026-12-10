@@ -10,7 +10,6 @@ Currently managing analytics at Threads Styling and building the next generation
 
 📈 Focus Areas: Data modeling, pipeline automation, self-service analytics
 
-🎯 Current Projects: Implementing modern data stack, building real-time dashboards
+🎯 Current Projects: Implementing modern data stack with dbt, building Agentic AI alerting in Looker.
 
-📚 Always Learning: DataOps, data mesh architectures, advanced visualization techniques
 
