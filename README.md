@@ -6,7 +6,7 @@ Turning raw data into actionable insights 📊 | Leading high-performing analyti
 
 Currently managing analytics at Toolstation (Travis Perkins Group) and building the next generation of data products.
 
-🔧 Tech Stack: SQL, Python, dbt, Airflow, BigQuery, Snowflake, Looker, Tableau
+🔧 Tech Stack: SQL, Python, dbt, Airflow, BigQuery, Looker (formerly Snowflake and Tableau)
 
 📈 Focus Areas: Data modeling, pipeline automation, self-service analytics
 
