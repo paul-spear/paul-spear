@@ -4,7 +4,7 @@
 
 Turning raw data into actionable insights 📊 | Leading high-performing analytics teams 👥 | Building scalable data solutions 🚀
 
-Currently managing analytics at Threads Styling and building the next generation of data products.
+Currently managing analytics at Toolstation (travis Perkins Group) and building the next generation of data products.
 
 🔧 Tech Stack: SQL, Python, dbt, Airflow, BigQuery, Snowflake, Looker, Tableau
 
